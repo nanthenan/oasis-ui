@@ -1,0 +1,1 @@
+{"name":"oasis-ui-focuscanvas","private":true,"version":"0.1.0","license":"MIT","scripts":{"build":"node build.mjs","test":"node --test tests/*.test.mjs"},"dependencies":{"esbuild":"^0.28.2","react":"^19.3.1","react-dom":"^19.3.1"}}

@@ -1,0 +1,4 @@
+node_modules/
+FocusCanvas.html
+.env*
+*.log
